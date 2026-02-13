@@ -1,0 +1,5 @@
+﻿FrequencyDictionary.obj : error LNK2005: "private: class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > __cdecl FrequencyDictionary::cleanWord(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> >)" (?cleanWord@FrequencyDictionary@@AEAA?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@V23@@Z) already defined in ConsoleApplication76.obj
+FrequencyDictionary.obj : error LNK2005: "public: void __cdecl FrequencyDictionary::printAll(void)const " (?printAll@FrequencyDictionary@@QEBAXXZ) already defined in ConsoleApplication76.obj
+FrequencyDictionary.obj : error LNK2005: "public: void __cdecl FrequencyDictionary::printMostFrequent(void)const " (?printMostFrequent@FrequencyDictionary@@QEBAXXZ) already defined in ConsoleApplication76.obj
+FrequencyDictionary.obj : error LNK2005: "public: void __cdecl FrequencyDictionary::readFromInput(void)" (?readFromInput@FrequencyDictionary@@QEAAXXZ) already defined in ConsoleApplication76.obj
+C:\Users\admin\source\repos\ConsoleApplication76\x64\Debug\ConsoleApplication76.exe : fatal error LNK1169: one or more multiply defined symbols found
